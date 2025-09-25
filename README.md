@@ -1,6 +1,13 @@
-# Scalable Web App with Authentication & Dashboard
+# TaskFlow - Scalable Web App with Authentication & Dashboard
 
-Frontend Developer Internship Assignment - A modern, scalable web application with JWT authentication and task management dashboard.
+🚀 **Frontend Developer Internship Assignment** - A modern, production-ready web application built with React.js and Node.js, featuring JWT authentication, task management dashboard, and guest demo mode.
+
+## 📁 Repository Information
+
+**GitHub Repository:** https://github.com/eres45/Web-App.git  
+**Live Demo:** Available via Guest Login (no database required)  
+**Assignment Type:** Frontend Developer Internship Application  
+**Completion Date:** September 2025
 
 ## 🚀 Features
 
@@ -12,6 +19,7 @@ Frontend Developer Internship Assignment - A modern, scalable web application wi
 - ✅ Task management with CRUD operations
 - ✅ Search and filter functionality
 - ✅ Logout flow
+- 🎭 **Guest Login Mode** - Demo without database dependencies
 
 ### Backend (Node.js + Express + MongoDB)
 - ✅ RESTful API with JWT authentication
@@ -44,8 +52,8 @@ Frontend Developer Internship Assignment - A modern, scalable web application wi
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd scalable-web-app
+   git clone https://github.com/eres45/Web-App.git
+   cd Web-App
    ```
 
 2. **Run the setup script**
@@ -80,10 +88,20 @@ Frontend Developer Internship Assignment - A modern, scalable web application wi
    - Email: `john@demo.com` | Password: `Demo123!`
    - Email: `jane@demo.com` | Password: `Demo123!`
 
-5. **Run the application**
+### 🎭 Quick Demo (Guest Login)
+**No database setup required!** 
+
+1. **Start the application**
    ```bash
+   git clone https://github.com/eres45/Web-App.git
+   cd Web-App
+   npm run install-all
    npm run dev
    ```
+
+2. **Open** http://localhost:3000/login
+
+3. **Click "🎭 Continue as Guest (Demo)"** - Instant access with demo tasks!
 
 ### Manual Installation
 
